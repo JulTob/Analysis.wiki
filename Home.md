@@ -4,7 +4,7 @@
 
 Ada Packages:
 
-straight_ruler Error Range
+:straight_ruler: Error Range
 
 Definition of Numeric type with Error Range.
 
@@ -16,7 +16,7 @@ Number =  Base ~ Error
 
 Operations: + - * / Put() Put_Line()
 
-call_me_hand Integer Intervals
+:call_me_hand: Integer Intervals
 
 Definition of Intervals of the type Integer.
 
@@ -35,7 +35,7 @@ Therefor AND and OR are not equivalent to Intersection nor Union of Interval Set
     But they can be constructed from the Interval objects and operations.
       That's why they were considered fundamental tenough to stay this way.
 
-bar_chart Bayesian
+:bar_chart: Bayesian
 
 Bayesian Operations with probability type, and suptypes for Hypothesis and Evidence. Also handy type Ratio, so far a rename of Float.
 
