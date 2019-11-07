@@ -3,14 +3,6 @@
 
 Ada Packages:
 
-
-📏 Error Range
-__________# Analysis
-
-> ## Analytic tools.
-
-Ada Packages:
-
 :straight_ruler: Error Range
 
 Definition of Numeric type with Error Range.
