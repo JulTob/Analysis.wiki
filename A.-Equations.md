@@ -49,4 +49,31 @@ A bottom sub-system with  such as
 ```
 Makes an **Indeterminated compatible system**. 
 
+##  𝓕𝓪𝓶𝓲𝓵𝓲𝓪 𝓭𝓮 𝓢𝓲𝓼𝓽𝓮𝓶𝓪𝓼 
+Sistemas de ecuaciones dependientes de un parámetro forman un sistema de ecuaciones.
+Un conjunto infinito de ecuaciones puede producir resultdos concretos (un resultado por ecuación) o casos incompatibles.   
+Ejemplo:
+```Ada
+x + y + 𝑘z = 1
+𝑘x + (𝑘-1)y + z = 𝑘
+x + y + z = 𝑘+1
 
+___________________
+1,   1, 𝑘 | 1
+𝑘, 𝑘-1, 1 | 𝑘 
+1,   1, 1 | 𝑘+1
+...
+1,   1,      𝑘 | 1
+0,  -1, 1-𝑘**2 | 0 
+0,   0,    1-𝑘 | 𝑘
+
+Resultado:
+
+x = ( 𝑘**3 - 𝑘**2 - 2𝑘 +1 ) / (1 - 𝑘)
+y = 𝑘**2 + 𝑘
+z = 𝑘 / (1-𝑘)
+
+ó
+Incompatible si k = 1
+
+```
