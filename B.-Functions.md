@@ -37,6 +37,6 @@ x:→±∞
 
 #   Curvature
 ```Ada
- 𝑓''(x) > 0   --  Curva  ◡
- 𝑓''(x) > 0   --  Curva  ◠
- 𝑓''(x) = 0   --  Sin Curvatura /
+ 𝑓''(x) > 0   --  Curva  ◡   Valle
+ 𝑓''(x) > 0   --  Curva  ◠   Monte
+ 𝑓''(x) = 0   --  Flat.      LLano.
