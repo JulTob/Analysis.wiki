@@ -1,6 +1,6 @@
 # ⑀ ∿ Signals and Systems ∿ ⑀ 
 
-### A signal 𝗫 that interceeds into a system 𝗛 produces an answer 𝗬 
+> ### A signal 𝗫 that interceeds into a system 𝗛 produces an answer 𝗬 
 
 On a time measured signal system that intercedence is called **Convolution**.
 ```math
@@ -13,11 +13,27 @@ y[n] = x[n] ∗ h[n] = ∑ x[k]h[n-k],  k:{-∞,∞}
 
 # Systems
 
-## Delta System/Sygnal
+## Delta System/Signal
 The identity unit.
 Satisfies 
 ```math
 x = x ∗ 𝛿 
+```
+
+
+## Linearity
+A **Linear** sistem is such as giben 
+```matlab
+x → h = y
+```
+Then it is such as:
+```matlab
+a·x → h = a·y
+x1 + x2 → h = y1 + y2
+```
+Therefor
+```matlab
+∑ ai·xi → h = ∑ ai·yi
 ```
 
 
